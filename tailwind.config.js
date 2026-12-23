@@ -58,20 +58,24 @@ export default {
                 },
             },
             fontFamily: {
-                sans: ["Nunito Sans", "sans-serif"],
+                sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+                display: ["Inter Tight", "Inter", "ui-sans-serif", "sans-serif"],
+                serif: ["Instrument Serif", "Times New Roman", "serif"],
+                mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "monospace"],
                 clash: ["Clash Display", "sans-serif"],
             },
             container: {
                 center: true,
                 padding: {
-                    DEFAULT: "1rem",
+                    DEFAULT: "1.25rem",
                     sm: "2rem",
-                    lg: "4rem",
-                    xl: "5rem",
-                    "2xl": "6rem",
+                    lg: "3rem",
+                },
+                screens: {
+                    "2xl": "1360px",
                 },
             },
         },
-        plugins: [tailwindcssAnimate],
     },
+    plugins: [tailwindcssAnimate],
 };

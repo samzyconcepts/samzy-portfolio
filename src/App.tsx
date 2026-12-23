@@ -1,25 +1,24 @@
-import { useEffect } from "react";
-
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/About";
 import Work from "./components/Work";
+import Design from "./components/Design";
+import Stack from "./components/Stack";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-import Aos from "aos";
-import "aos/dist/aos.css";
-
 function App() {
-    useEffect(() => {
-        Aos.init({ once: true });
-    });
-
     return (
         <>
             <Navbar />
             <Hero />
-            <Work />
-            <Contact />
+            <main id="main">
+                <About />
+                <Work />
+                <Design />
+                <Stack />
+                <Contact />
+            </main>
             <Footer />
         </>
     );
